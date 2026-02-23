@@ -1,0 +1,22 @@
+{
+  "agents": {
+    "campaign_coordinator": {
+      "agent_id": "699c80de90171ae9b4817c4e",
+      "type": "manager",
+      "managed_agents": ["699c80bcc4b74c5a83ecec34", "699c80bc2559b648e4512676"]
+    },
+    "content_strategist": {
+      "agent_id": "699c80bcc4b74c5a83ecec34",
+      "type": "sub-agent"
+    },
+    "seo_analyst": {
+      "agent_id": "699c80bc2559b648e4512676",
+      "type": "sub-agent"
+    },
+    "graphic_designer": {
+      "agent_id": "699c80ee90171ae9b4817c50",
+      "type": "independent",
+      "has_image_output": true
+    }
+  }
+}

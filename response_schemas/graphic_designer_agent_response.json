@@ -1,0 +1,40 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "699c80ee90171ae9b4817c50",
+  "description": "Generates platform-ready social media graphics (Instagram posts, LinkedIn banners, story templates) based on approved content and campaign brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "graphics": [
+      {
+        "platform": "string",
+        "format_type": "string",
+        "dimensions": "string",
+        "design_description": "string",
+        "text_overlay": "string"
+      }
+    ],
+    "design_notes": "string"
+  },
+  "example_response": {
+    "graphics": [
+      {
+        "platform": "sample string",
+        "format_type": "sample string",
+        "dimensions": "sample string",
+        "design_description": "sample string",
+        "text_overlay": "sample string"
+      }
+    ],
+    "design_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

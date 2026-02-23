@@ -1,0 +1,86 @@
+{
+  "agent_name": "Campaign Coordinator",
+  "agent_id": "699c80de90171ae9b4817c4e",
+  "description": "Orchestrates the content creation workflow \u2014 routes campaign briefs to sub-agents, combines strategy copy with SEO recommendations into a unified content package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_summary": "string",
+    "platforms": [
+      {
+        "platform_name": "string",
+        "posts": [
+          {
+            "variation_number": "number",
+            "caption": "string",
+            "character_count": "number",
+            "call_to_action": "string",
+            "content_type": "string"
+          }
+        ],
+        "platform_hashtags": [
+          "string"
+        ]
+      }
+    ],
+    "seo_analysis": {
+      "keywords": [
+        {
+          "keyword": "string",
+          "relevance_score": "number",
+          "trend_status": "string"
+        }
+      ],
+      "readability": {
+        "grade_level": "string",
+        "score": "number",
+        "assessment": "string"
+      },
+      "seo_score": "number",
+      "improvement_suggestions": [
+        "string"
+      ]
+    },
+    "content_plan_summary": "string"
+  },
+  "example_response": {
+    "campaign_summary": "sample string",
+    "platforms": [
+      {
+        "platform_name": "sample string",
+        "posts": [
+          {
+            "variation_number": 0,
+            "caption": "sample string",
+            "character_count": 0,
+            "call_to_action": "sample string",
+            "content_type": "sample string"
+          }
+        ],
+        "platform_hashtags": [
+          "sample string"
+        ]
+      }
+    ],
+    "seo_analysis": {
+      "keywords": [
+        {
+          "keyword": "sample string",
+          "relevance_score": 0,
+          "trend_status": "sample string"
+        }
+      ],
+      "readability": {
+        "grade_level": "sample string",
+        "score": 0,
+        "assessment": "sample string"
+      },
+      "seo_score": 0,
+      "improvement_suggestions": [
+        "sample string"
+      ]
+    },
+    "content_plan_summary": "sample string"
+  }
+}
